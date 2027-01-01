@@ -9,12 +9,12 @@
         "imageUrl": "https://cdn.jsdelivr.net/gh/intro-skipper/manifest@a434e00edba70493794e25917cc8d3326d5a85c6/images/intro-skipper/logo.png",
         "versions": [
             {
-                "version": "12.0.8.36",
-                "changelog": "- Prerelease build of commit [`957fba7c`](https://github.com/intro-skipper/intro-skipper/commit/957fba7c44137b495ebf82dd6a819b707bfadde1)",
+                "version": "12.0.8.37",
+                "changelog": "- Prerelease build of commit [`2bd9d1a4`](https://github.com/intro-skipper/intro-skipper/commit/2bd9d1a4549744f02e9413997b893282e62713b5)",
                 "targetAbi": "12.4.0.0",
-                "sourceUrl": "https://github.com/intro-skipper/intro-skipper/releases/download/12.0/prerelease/intro-skipper-v12.0.8.36.zip",
-                "checksum": "249e1f7ba53d66aa55771b0f05f422bf",
-                "timestamp": "2027-01-01T16:41:42Z"
+                "sourceUrl": "https://github.com/intro-skipper/intro-skipper/releases/download/12.0/prerelease/intro-skipper-v12.0.8.37.zip",
+                "checksum": "bb3e4cc3e4b3628ca6bb35b6677ba456",
+                "timestamp": "2027-01-01T17:43:51Z"
             }
         ]
     }
